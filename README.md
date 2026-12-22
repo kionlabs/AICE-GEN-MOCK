@@ -4,12 +4,15 @@ WISE EDU 강사용 비공식 생성형 AI 모의 연습 교실입니다. 자체 
 
 ## 1. 강사가 교실 만들기
 
-1. ZIP 압축을 풀고 index.html을 더블클릭해 연습하세요. 파일을 한 폴더에 유지합니다.
-2. GitHub에서 New repository를 눌러 본인 계정으로 공개 저장소 AICE-GEN-MOCK을 만듭니다. 기존 저장소와 구분하세요.
-3. Upload files에서 압축을 푼 폴더 **안의 파일**을 함께 올립니다. 저장소 첫 화면에 index.html이 보여야 합니다. Commit changes를 누릅니다.
-4. Settings → General의 Template repository를 켜면 다른 강사가 Use this template → Create a new repository로 사본을 만들 수 있습니다. 원본을 수정하지 말고 각자의 사본을 사용하세요.
-5. 각 사본에서 Settings → Pages → Deploy from a branch → main → /(root) → Save를 선택합니다. 배포를 마치면 Visit site로 열어 주소를 공유합니다.
-6. 수강생에게 공개하기 전 학습 모드 1번의 힌트와 모의고사 5번의 잠금 상태를 확인하세요.
+[모의고사 먼저 체험하기](https://kionlabs.github.io/AICE-GEN-MOCK/) · [내 계정으로 템플릿 복제하기](https://github.com/kionlabs/AICE-GEN-MOCK/generate)
+
+1. GitHub에 로그인한 뒤 위 복제 링크를 누르거나 **Use this template → Create a new repository**를 선택합니다.
+2. Owner에 본인 계정, Repository name에 **aice-gen-mock**을 입력하고 **Public → Create repository**를 누릅니다. 공개해도 되는 자료만 사용하세요.
+3. 본인 저장소의 config.js를 열고 연필 버튼을 눌러 강사명과 회차를 변경한 뒤 **Commit changes**로 저장합니다.
+4. 본인 저장소에서 **Settings → Pages → Deploy from a branch → main → /(root) → Save**를 선택합니다.
+5. 배포 후 **Visit site**를 눌러 내 강사명과 학습 모드 1번을 확인합니다. 수강생에게는 본인이 만든 사이트 주소를 공유하세요. 예시 주소는 https://내아이디.github.io/aice-gen-mock/ 입니다.
+
+인터넷 없이 연습하려면 Code → Download ZIP으로 내려받아 압축을 풀고 index.html을 엽니다.
 
 ## 2. 개인화
 
@@ -36,3 +39,4 @@ bank.js는 문제·제공자료·인식 패턴·예제 요청·해설을, engine
 기기는 한 대, 브라우저 탭은 하나만 사용하세요. 기록은 주소·모드·버전별로 해당 브라우저에만 저장됩니다. 창을 닫아도 기기 시계 기준으로 시간이 흐르고 재입장 시 만료를 처리합니다. 시크릿 모드, 저장 차단, 파일 경로 변경 또는 저장 공간 부족 시 복구가 어려울 수 있습니다. GitHub Pages 주소에서 운영하는 것을 권장합니다. 공용 PC에서는 결과를 저장한 후 모드별 기록을 삭제하세요.
 
 서버로 제출되거나 강사에게 자동 전송되지 않습니다. 문제와 응답 규칙은 공개되어 있으며, 동의어·부정문·복잡한 조건 변경을 완전히 해석하지 못합니다. 인식한 조건은 대화 안에서 누적되므로 처음부터 비교하려면 새 대화를 사용하세요. 점수는 프롬프트 연습용입니다. 실제 결과의 타당성과 연계 계산의 정확성은 강사와 함께 검토하세요.
+
